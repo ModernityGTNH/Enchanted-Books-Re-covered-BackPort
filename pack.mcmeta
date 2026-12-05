@@ -1,0 +1,12 @@
+{
+	"pack":
+	{
+		"pack_format": 1,
+		"description": "New book covers for enchanted books, backported by Modernity-GTNH Team."
+	},
+
+	"textures_patcher":
+	{
+		"enableSeparateEnchantedBookTextures": true
+	}
+}
